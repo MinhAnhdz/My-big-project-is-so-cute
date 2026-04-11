@@ -1,11 +1,14 @@
 import './App.css'
-import Signin from './signin'
-function App() {
+import SignInPage from './SignInPage'
+import SignUpPage from './SignUpPage';
+import { BrowserRouter } from 'react-router-dom';
 
+function App() {
   return (
-    <>
-      <Signin />
-    </>
+    <BrowserRouter>
+      <SignInPage />
+      <SignUpPage />
+    </BrowserRouter>
   )
 }
 
