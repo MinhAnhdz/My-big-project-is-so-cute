@@ -13,11 +13,11 @@ const SignInPage = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6 }}
-                className="w-full max-w-[450px] backdrop-blur-xl bg-gray-900/80 flex flex-col px-8 py-10 rounded-[40px] shadow-2xl border border-white/10"
+                className="w-full max-w-112.5 backdrop-blur-xl bg-gray-900/80 flex flex-col px-8 py-10 rounded-[40px] shadow-2xl border border-white/10"
             >
                 <div className="text-center mb-10">
                     <h1 className="text-pink-400 text-5xl font-bold font-serif tracking-tight drop-shadow-md">
-                        Okaeri, Senpai! ✨
+                        Daisuki, Senpai! ✨
                     </h1>
                 </div>
 
@@ -41,7 +41,7 @@ const SignInPage = () => {
                         <button
                             type="button"
                             onClick={() => setShowPassword(!showPassword)}
-                            className="absolute right-4 top-[46px] text-white/50 hover:text-pink-400 transition-colors"
+                            className="absolute right-4 top-11.5 text-white/50 hover:text-pink-400 transition-colors"
                         >
                             {showPassword ? <EyeOff size={20} /> : <Eye size={20} />}
                         </button>

@@ -1,13 +1,17 @@
 import './App.css'
 import SignInPage from './SignInPage'
 import SignUpPage from './SignUpPage';
-import { BrowserRouter } from 'react-router-dom';
+import Header from './Header';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
 function App() {
   return (
     <BrowserRouter>
-      <SignInPage />
-      <SignUpPage />
+      <Header />
+      <Routes>
+        <Route path="/SignIn" element={<SignInPage />} />
+        <Route path="/SignUp" element={<SignUpPage />} />
+      </Routes>
     </BrowserRouter>
   )
 }
