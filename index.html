@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Có cái này hay lắm!</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.34.0/dist/tabler-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" id="wrap">
+  <canvas class="bg" id="bgc"></canvas>
+  <canvas id="conf"></canvas>
+  <div class="lanterns" id="lanterns"></div>
+  <div class="petals" id="petals"></div>
+
+  <div class="page cover visible" id="coverPage">
+    <div class="stars-row" style="margin-bottom:.5rem;">
+      <span class="star-item" style="--d:1.8s;--dd:0s">★</span>
+      <span class="star-item" style="--d:2.2s;--dd:.3s">✦</span>
+      <span class="star-item" style="--d:1.5s;--dd:.6s">★</span>
+      <span class="star-item" style="--d:2.5s;--dd:.1s">✦</span>
+      <span class="star-item" style="--d:1.9s;--dd:.8s">★</span>
+      <span class="star-item" style="--d:2.1s;--dd:.4s">✦</span>
+      <span class="star-item" style="--d:1.7s;--dd:.2s">★</span>
+    </div>
+
+    <p class="cover-title">Có một lá thư<br>dành riêng cho em 💌</p>
+    <p class="cover-sub">Từ Minh Anh</p>
+
+    <div class="envelope-wrap" id="envBtn">
+      <div class="envelope">
+        <div class="env-body">
+          <div class="env-lines">
+            <div class="env-line" style="width:90px"></div>
+            <div class="env-line" style="width:70px"></div>
+            <div class="env-line" style="width:80px"></div>
+          </div>
+          <div class="env-seal">✉️</div>
+        </div>
+        <div class="env-flap"></div>
+        <div class="env-flap-border"></div>
+      </div>
+    </div>
+
+    <div class="open-hint">
+      <span class="hint-arrow">👆</span>
+      <span>Nhấn vào phong thư để mở</span>
+    </div>
+  </div>
+
+  <div class="page wishes-page hidden" id="wishesPage">
+    <div class="wp-inner">
+      <div class="header-area">
+        <div class="medal">🎓</div>
+        <p class="h-title">Tiếp thu những lời chúc tốt đẹp từ các anh đê</p> ✨</p>
+        <p class="h-sub">Kỳ thi THPT 2025 — Cố lên em nhé!</p>
+      </div>
+
+      <div class="progress-row">
+        <div class="prog-track"><div class="prog-fill" id="pf" style="width:25%"></div></div>
+        <span class="prog-label" id="plabel">1/4</span>
+      </div>
+
+      <div class="slide-zone">
+        <div class="slides-row" id="sr">
+          <div class="slide sl0">
+            <div class="slide-top">
+              <div class="slide-icon-box ib0">🌸</div>
+              <div class="slide-meta">
+                <div class="slide-num sn0">LỜI CHÚC 01</div>
+                <div class="slide-title-t">Từ 1 anh có ny giấu tên!</div>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <p class="slide-text-t">Học tài thi phận, nhưng chỉ cần em giữ được một cái đầu lạnh và tinh thần thoải mái, em đã nắm chắc 50% chiến thắng rồi. Hít thở sâu và tin vào bản thân nhé!</p>
+            <span class="slide-tag tag0">Thằng này nói khá</span>
+          </div>
+          <div class="slide sl1">
+            <div class="slide-top">
+              <div class="slide-icon-box ib1">✏️</div>
+              <div class="slide-meta">
+                <div class="slide-num sn1">LỜI CHÚC 02</div>
+                <div class="slide-title-t">Từ 1 anh béo Nghệ An giấu tên!</div>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <p class="slide-text-t">Gặp câu dễ không chủ quan, gặp câu khó không hoang mang. Đọc kỹ đề, tô chắc đáp án và không để sót câu nào. Nhớ ăn uống đầy đủ nếu không sẽ phải xin giấy nháp để lót dạ!</p>
+            <span class="slide-tag tag1">Éo ai như m cả duma</span>
+          </div>
+          <div class="slide sl2">
+            <div class="slide-top">
+              <div class="slide-icon-box ib2">🎉</div>
+              <div class="slide-meta">
+                <div class="slide-num sn2">LỜI CHÚC 03</div>
+                <div class="slide-title-t">Từ 1 anh zai với ước mơ làm cảnh sát sau đó aim NEU và trật phải qua UET làm 1 thằng dev</div>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <p class="slide-text-t">Những đêm thức khuya ôn bài, những xấp đề cao ngất ngưỡng đều sẽ được đền đáp xứng đáng. Chúc em đậu vào nguyện vọng 1 mơ ước của mình!</p>
+            <span class="slide-tag tag2">Quả câu chúc công nghiệp vcl</span>
+          </div>
+          <div class="slide sl3">
+            <div class="slide-top">
+              <div class="slide-icon-box ib3">💪</div>
+              <div class="slide-meta">
+                <div class="slide-num sn3">LỜI CHÚC 04</div>
+                <div class="slide-title-t">Từ anh Minh Anh </div>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <p class="slide-text-t">Mấy ngày cuối này đừng cố quá sức nha, ăn uống đầy đủ và ngủ sớm để có phong độ tốt nhất khi bước vào phòng thi. Cả trường đang cổ vũ em!</p>
+            <span class="slide-tag tag3">Câu này chúc đỉnh cao vcl</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dots-row" id="dots">
+        <button class="dot-btn on" onclick="goTo(0)" aria-label="Lời chúc 1"></button>
+        <button class="dot-btn" onclick="goTo(1)" aria-label="Lời chúc 2"></button>
+        <button class="dot-btn" onclick="goTo(2)" aria-label="Lời chúc 3"></button>
+        <button class="dot-btn" onclick="goTo(3)" aria-label="Lời chúc 4"></button>
+      </div>
+
+      <div class="nav-area">
+        <button class="nav-btn" id="pb" onclick="prev()" disabled aria-label="Trước">
+          <i class="ti ti-arrow-left" aria-hidden="true"></i>
+        </button>
+        <button class="auto-btn on" id="ab" onclick="toggleAuto()" aria-label="Tạm dừng">
+          <i class="ti ti-player-pause" id="ai" aria-hidden="true"></i>
+        </button>
+        <button class="cta" id="ctaBtn" onclick="handleCta()" disabled>Đọc hết rồi hẵng bấm 🔒</button>
+        <button class="nav-btn" id="nb" onclick="next()" aria-label="Tiếp">
+          <i class="ti ti-arrow-right" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
